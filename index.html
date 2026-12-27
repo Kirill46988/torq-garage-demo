@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демо автомайстерні TORQ Garage. Діагностика, ремонт і обслуговування автомобілів.">
+  <title>TORQ Garage — автомайстерня</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="TORQ Garage, на початок"><span class="mark">T</span><span>TORQ<small> GARAGE</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Меню</button>
+    <nav id="navigation" aria-label="Навігація">
+      <a href="#services">Послуги</a>
+      <a href="#process">Як працюємо</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+    <button class="button small book">Записатися <span>↗</span></button>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> АВТОМАЙСТЕРНЯ</p>
+        <h1>Твоя машина<br>в надійних <em>руках.</em></h1>
+        <p class="intro">Діагностика, ремонт і сервіс автомобілів. Пояснюємо кожен крок і погоджуємо роботи заздалегідь.</p>
+        <div class="actions">
+          <button class="button book">Записатися на сервіс <span>↗</span></button>
+          <a class="text-link" href="#services">Наші послуги <span>↓</span></a>
+        </div>
+      </div>
+      <div class="visual">
+        <div class="vehicle" tabindex="0" aria-label="Фото автомобіля. Рухайте вказівником, перетягуйте або використовуйте стрілки для нахилу.">
+          <img src="assets/mercedes-hero-hd.png" alt="Чорний седан Mercedes-Benz у ракурсі три чверті" width="1424" height="668" draggable="false">
+        </div>
+      </div>
+    </section>
+    <section class="section" id="services">
+      <p class="eyebrow"><span class="dot"></span> ЩО МИ РОБИМО</p>
+      <h2>Послуги майстерні</h2>
+      <div class="cards">
+        <article><span class="number">01</span><h3>Діагностика</h3><p>Перевірка систем авто та пояснення результатів.</p></article>
+        <article><span class="number">02</span><h3>Техобслуговування</h3><p>Заміна оливи, фільтрів та планові роботи.</p></article>
+        <article><span class="number">03</span><h3>Ходова частина</h3><p>Огляд і ремонт елементів підвіски та гальм.</p></article>
+      </div>
+    </section>
+    <section class="section process" id="process">
+      <p class="eyebrow"><span class="dot"></span> ПОРЯДОК РОБОТИ</p>
+      <h2>Як усе відбувається</h2>
+      <ol><li>Залишаєте заявку.</li><li>Узгоджуємо час і проводимо огляд.</li><li>Погоджуємо вартість перед ремонтом.</li></ol>
+    </section>
+    <section class="section" id="contacts">
+      <p class="eyebrow"><span class="dot"></span> ЗВ’ЯЗОК</p>
+      <h2>Потрібен сервіс?</h2>
+      <p>Залиште заявку, щоб обговорити ваш автомобіль.</p>
+      <button class="button book">Залишити заявку <span>↗</span></button>
+    </section>
+  </main>
+  <footer>
+    <span>© TORQ Garage · Демо-проєкт</span>
+  </footer>
+  <dialog id="booking">
+    <form id="booking-form">
+      <button class="close" type="button" aria-label="Закрити">×</button>
+      <p class="eyebrow">TORQ GARAGE</p>
+      <h2>Запис на сервіс</h2>
+      <label>Ваше ім’я<input name="name" required autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required autocomplete="tel" minlength="7"></label>
+      <label>Що потрібно зробити?<textarea name="details" rows="3" required></textarea></label>
+      <button class="button" type="submit">Підготувати заявку ↗</button>
+      <p class="form-note" role="status">Демо: заявка завантажується файлом і нікуди не надсилається.</p>
+    </form>
+  </dialog>
+</body>
+</html>
